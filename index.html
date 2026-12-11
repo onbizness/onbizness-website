@@ -2,250 +2,337 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="description" content="OnBizness Group is a boutique management consulting firm specializing in enterprise transformation, intelligent automation, and agile portfolio governance. Trusted by Fidelity, Capital One, and Citi.">
+<meta name="description" content="OnBizness Group is a boutique management consulting firm specializing in enterprise transformation, intelligent automation, and agile portfolio governance. Trusted by leaders at three of the largest U.S. financial institutions.">
+<link rel="canonical" href="https://onbiznessgroup.com/">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>OnBizness Group | Turning Vision Into Reality Through Structured and Transparent Execution</title>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=DM+Serif+Display&display=swap" rel="stylesheet">
-
-<link rel="canonical" href="https://onbiznessgroup.com/">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="OnBizness Group">
-<meta property="og:title" content="OnBizness Group | Enterprise Transformation Consulting">
-<meta property="og:description" content="Senior led consulting that closes the gap between what leadership decides and what teams deliver. 26 years. Fortune 500 clients.">
-<meta property="og:url" content="https://onbiznessgroup.com/">
-<meta property="og:image" content="https://onbiznessgroup.com/hero.jpg">
-<meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "ProfessionalService",
-  "@id": "https://onbiznessgroup.com/#organization",
-  "name": "OnBizness Group",
-  "url": "https://onbiznessgroup.com/",
-  "logo": "https://onbiznessgroup.com/logo.png",
-  "image": "https://onbiznessgroup.com/hero.jpg",
-  "description": "Senior led management consulting firm specializing in enterprise transformation enablement, agile portfolio governance, and intelligent automation advisory.",
-  "slogan": "Senior Led. Hands On. Enterprise Ready.",
-  "telephone": "+1-813-334-7932",
-  "email": "contact@onbiznessgroup.com",
-  "foundingDate": "2000-02",
-  "address": {
-    "@type": "PostalAddress",
-    "addressLocality": "Odessa",
-    "addressRegion": "FL",
-    "addressCountry": "US"
-  },
-  "areaServed": {
-    "@type": "Country",
-    "name": "United States"
-  },
-  "knowsLanguage": [
-    "en",
-    "es"
-  ],
-  "founder": {
-    "@type": "Person",
-    "@id": "https://onbiznessgroup.com/about#julian",
-    "name": "Julian Montealegre",
-    "jobTitle": "Founder and Managing Principal",
-    "sameAs": "https://www.linkedin.com/in/julian-montealegre"
-  },
-  "hasOfferCatalog": {
-    "@type": "OfferCatalog",
-    "name": "Consulting Services",
-    "itemListElement": [
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "Enterprise Transformation Enablement"
-        }
-      },
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "Intelligent Automation and AI Advisory"
-        }
-      },
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "Agile Portfolio Governance"
-        }
-      }
-    ]
-  }
-}
-</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
   :root {
-    --navy: #0B1F3A; --navy-mid: #122847; --steel: #2A5F8F;
-    --cyan: #00AEEF; --cyan-dim: #0099D4; --offwhite: #F4F6F9;
-    --white: #FFFFFF; --muted: #8A9BB0; --border: rgba(255,255,255,0.08);
-    --font-display: 'DM Serif Display', serif; --font-body: 'Inter', sans-serif;
+    --ink: #0A1B30;
+    --panel: #0F2440;
+    --line: #233B58;
+    --text: #E9EFF6;
+    --muted: #9FB0C4;
+    --cyan: #29C7FF;
+    --cyan-deep: #10B0EC;
+    --amber: #F2B544;
+    --font: 'Hanken Grotesk', system-ui, -apple-system, 'Segoe UI', sans-serif;
   }
 
   html { scroll-behavior: smooth; }
-  body { font-family: var(--font-body); background: var(--offwhite); color: var(--navy); font-size: 16px; line-height: 1.7; }
+  body { font-family: var(--font); background: var(--ink); color: var(--text); font-size: 1.0625rem; line-height: 1.65; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+
+  .wrap { max-width: 1160px; margin: 0 auto; padding: 0 1.5rem; }
 
   /* NAV */
-  nav { background: var(--navy); position: sticky; top: 0; z-index: 100; border-bottom: 1px solid var(--border); }
-  .nav-inner { max-width: 1100px; margin: 0 auto; padding: 0 1.5rem; display: flex; align-items: center; justify-content: space-between; height: 64px; }
+  nav { background: var(--ink); position: sticky; top: 0; z-index: 100; border-bottom: 1px solid var(--line); }
+  .nav-inner { max-width: 1160px; margin: 0 auto; padding: 0 1.5rem; display: flex; align-items: center; justify-content: space-between; height: 68px; }
   .logo img { height: 36px; width: auto; display: block; }
-  .nav-links { display: flex; gap: 2rem; list-style: none; }
-  .nav-links a { color: var(--muted); text-decoration: none; font-size: 0.875rem; font-weight: 500; letter-spacing: 0.02em; transition: color 0.2s; }
-  .nav-links a:hover, .nav-links a.active { color: var(--white); }
-  .nav-cta { background: var(--cyan); color: var(--navy) !important; padding: 0.5rem 1.25rem; border-radius: 4px; font-weight: 600 !important; font-size: 0.875rem !important; }
-  .nav-cta:hover { background: var(--cyan-dim); }
+  .nav-links { display: flex; gap: 2rem; list-style: none; align-items: center; }
+  .nav-links a { color: var(--muted); text-decoration: none; font-size: 0.9375rem; font-weight: 500; transition: color 0.2s; }
+  .nav-links a:hover, .nav-links a.active { color: var(--text); }
+  .nav-links a.nav-cta { color: var(--cyan); border: 1px solid var(--cyan); padding: 0.5rem 1.15rem; border-radius: 3px; font-weight: 600; transition: background 0.2s, color 0.2s; }
+  .nav-links a.nav-cta:hover { background: var(--cyan); color: var(--ink); }
 
-  /* HAMBURGER */
   .hamburger { display: none; flex-direction: column; justify-content: center; gap: 5px; background: none; border: none; cursor: pointer; padding: 4px; }
-  .hamburger span { display: block; width: 24px; height: 2px; background: var(--white); border-radius: 2px; transition: all 0.3s; }
+  .hamburger span { display: block; width: 24px; height: 2px; background: var(--text); border-radius: 2px; transition: all 0.3s; }
   .hamburger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
   .hamburger.open span:nth-child(2) { opacity: 0; }
   .hamburger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
 
-  /* MOBILE MENU */
-  .mobile-menu { display: none; position: fixed; top: 64px; left: 0; right: 0; bottom: 0; background: var(--navy); z-index: 99; flex-direction: column; padding: 2rem 1.5rem; gap: 0; overflow-y: auto; }
+  .mobile-menu { display: none; position: fixed; top: 68px; left: 0; right: 0; bottom: 0; background: var(--ink); z-index: 99; flex-direction: column; padding: 2rem 1.5rem; overflow-y: auto; }
   .mobile-menu.open { display: flex; }
-  .mobile-menu a { color: var(--muted); text-decoration: none; font-size: 1.125rem; font-weight: 500; padding: 1rem 0; border-bottom: 1px solid var(--border); transition: color 0.2s; }
-  .mobile-menu a:hover, .mobile-menu a.active { color: var(--white); }
-  .mobile-menu .mobile-cta { margin-top: 1.5rem; background: var(--cyan); color: var(--navy) !important; text-align: center; padding: 1rem; border-radius: 4px; font-weight: 600; border-bottom: none; }
+  .mobile-menu a { color: var(--muted); text-decoration: none; font-size: 1.125rem; font-weight: 500; padding: 1rem 0; border-bottom: 1px solid var(--line); }
+  .mobile-menu a:hover, .mobile-menu a.active { color: var(--text); }
+  .mobile-menu a.mobile-cta { margin-top: 1.5rem; background: var(--cyan); color: var(--ink); text-align: center; padding: 1rem; border-radius: 3px; font-weight: 600; border-bottom: none; }
+
+  /* BUTTONS */
+  .btn { box-shadow: 0 0 22px rgba(41,199,255,0.28); display: inline-block; background: var(--cyan); color: var(--ink); font-weight: 600; font-size: 1rem; padding: 0.9rem 1.9rem; border-radius: 3px; text-decoration: none; transition: background 0.2s; white-space: nowrap; }
+  .btn:hover { background: var(--cyan-deep); box-shadow: 0 0 28px rgba(41,199,255,0.45); }
+  .link { color: var(--cyan); font-weight: 600; text-decoration: none; border-bottom: 1px solid var(--cyan); padding-bottom: 2px; }
+  .link:hover { opacity: 0.85; }
 
   /* HERO */
-  .hero {
-    background: var(--navy);
-    color: var(--white);
-    padding: 5rem 1.5rem 4rem;
-    position: relative;
-    overflow: hidden;
-  }
-  .hero::before {
-    content: '';
-    position: absolute;
-    inset: 0;
-    background:
-      linear-gradient(to right, rgba(11,31,58,0.92) 25%, rgba(11,31,58,0.40) 100%),
-      url('hero.jpg') center center / cover no-repeat;
-    z-index: 0;
-  }
-  .hero-inner { position: relative; z-index: 1; max-width: 1100px; margin: 0 auto; }
-  .hero-eyebrow { display: inline-block; font-size: 0.75rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--cyan); margin-bottom: 1.25rem; border: 1px solid rgba(0,174,239,0.3); padding: 0.35rem 0.85rem; border-radius: 2px; }
-  .hero h1 { font-family: var(--font-display); font-size: clamp(2rem, 5vw, 3.75rem); line-height: 1.15; color: var(--white); max-width: 720px; margin-bottom: 1.25rem; }
-  .hero h1 em { font-style: normal; color: var(--cyan); }
-  .hero-sub { font-size: 1rem; color: var(--white); max-width: 600px; margin-bottom: 2rem; line-height: 1.75; }
-  .btn-primary { display: inline-block; background: var(--cyan); color: var(--navy); font-weight: 600; font-size: 0.9375rem; padding: 0.875rem 2rem; border-radius: 4px; text-decoration: none; transition: background 0.2s; }
-  .btn-primary:hover { background: var(--cyan-dim); }
-  .hero-stats { display: flex; gap: 2.5rem; margin-top: 3.5rem; padding-top: 2.5rem; border-top: 1px solid var(--border); flex-wrap: wrap; }
-  .stat-num { font-family: var(--font-display); font-size: 2rem; color: var(--white); line-height: 1; margin-bottom: 0.25rem; }
-  .stat-num span { color: var(--cyan); }
-  .stat-label { font-size: 0.8125rem; color: var(--muted); }
+  .hero { padding: 6rem 0 5rem; background:
+    linear-gradient(180deg, transparent 72%, var(--ink) 100%),
+    radial-gradient(ellipse 55% 75% at 88% 0%, rgba(41,199,255,0.40), transparent 62%),
+    radial-gradient(ellipse 60% 70% at 5% 105%, rgba(61,92,255,0.44), transparent 66%),
+    linear-gradient(180deg, #0E2B55 0%, var(--ink) 100%); }
+  .hero h1, .band h2, .closing h2, .statement p, .midcta p { text-wrap: balance; }
+  .nw { white-space: nowrap; }
+  .hero .eyebrow { color: var(--cyan); font-size: 0.9375rem; font-weight: 600; margin-bottom: 1.5rem; }
+  .hero-main { display: grid; grid-template-columns: minmax(0, 1fr) 15rem; gap: 4rem; align-items: end; }
+  .hero h1 { font-size: clamp(2.25rem, 4.6vw, 3.75rem); font-weight: 600; line-height: 1.07; letter-spacing: -0.025em; max-width: 14em; margin-bottom: 1.75rem; }
+  .hero .sub { font-size: 1.1875rem; color: var(--muted); max-width: 40em; line-height: 1.7; margin-bottom: 2.25rem; }
+  .hero .actions { display: flex; gap: 1.75rem; flex-wrap: wrap; align-items: center; }
 
-  /* SECTIONS */
-  section { padding: 4rem 1.5rem; }
-  .section-inner { max-width: 1100px; margin: 0 auto; }
-  .section-label { font-size: 0.75rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--steel); margin-bottom: 1rem; }
-  .section-title { font-family: var(--font-display); font-size: clamp(1.5rem, 3vw, 2.5rem); color: var(--navy); line-height: 1.2; margin-bottom: 1.25rem; }
+  /* THE EXECUTION LINE */
+  .trace { margin-top: 5rem; }
+  .trace ol { list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); }
+  .trace li { position: relative; padding: 1.75rem 1.5rem 0 0; }
+  .trace li::before { content: ''; position: absolute; top: -5px; left: 0; width: 11px; height: 11px; border-radius: 50%; background: var(--cyan); }
+  .trace li::after { content: ''; position: absolute; top: -1px; left: 11px; right: 0; height: 2px; background: var(--cyan); transform-origin: left center; animation: draw 0.7s ease-out both; animation-delay: var(--d, 0s); }
+  .trace li:nth-child(1) { --d: 0.2s; }
+  .trace li:nth-child(2) { --d: 0.9s; }
+  .trace li:nth-child(3) { --d: 1.6s; }
+  .trace li:nth-child(2)::after { background: none; height: 0; border-top: 2px dashed var(--amber); }
+  .trace li:nth-child(4)::after { display: none; }
+  .trace li:nth-child(4)::before { background: var(--ink); border: 2px solid var(--cyan); width: 13px; height: 13px; top: -6px; }
+  .trace h3 { font-size: 1.125rem; font-weight: 600; margin-bottom: 0.25rem; }
+  .trace p { font-size: 0.9375rem; color: var(--muted); line-height: 1.55; }
+  .trace .gap-note { color: var(--amber); margin-top: 0.75rem; font-weight: 500; }
 
-  /* VALUE PROP */
-  .value-prop { background: var(--white); }
-  .vp-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: center; margin-top: 2.5rem; }
-  .vp-callout { background: var(--navy); color: var(--white); padding: 2rem; border-radius: 6px; position: relative; }
-  .vp-callout::before { content: ''; position: absolute; top: 0; left: 0; width: 4px; height: 100%; background: var(--cyan); border-radius: 6px 0 0 6px; }
-  .vp-callout p { font-size: 1rem; line-height: 1.8; color: rgba(255,255,255,0.85); margin-bottom: 1rem; }
-  .vp-callout p:last-child { margin-bottom: 0; }
-  .vp-aside p { font-size: 1rem; color: #3D5166; line-height: 1.8; margin-bottom: 1rem; }
-  .vp-aside p:last-child { margin-bottom: 0; }
-  .deck-line { display: block; font-size: 1.0625rem; font-weight: 600; color: var(--navy); border-left: 3px solid var(--cyan); padding-left: 1rem; margin: 1.25rem 0; line-height: 1.4; }
+  @keyframes draw { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+  @keyframes drawY { from { transform: scaleY(0); } to { transform: scaleY(1); } }
+
+  .proof { display: flex; flex-direction: column; gap: 2rem; padding-left: 2rem; border-left: 1px solid var(--line); }
+  .proof p { color: var(--muted); font-size: 0.9375rem; max-width: 24em; line-height: 1.5; }
+  .proof strong { display: block; color: var(--cyan); font-size: 1.75rem; font-weight: 600; letter-spacing: -0.02em; line-height: 1.2; }
+
+  /* STATEMENT */
+  .statement { background: var(--panel); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 4rem 0; }
+  .statement p { font-size: clamp(1.75rem, 4vw, 3rem); font-weight: 600; letter-spacing: -0.02em; line-height: 1.15; }
+
+  /* BANDS */
+  .band { padding: 6rem 0; }
+  .band + .band { border-top: 1px solid var(--line); }
+  .band h2 { font-size: clamp(1.625rem, 3.2vw, 2.5rem); font-weight: 600; letter-spacing: -0.02em; line-height: 1.15; max-width: 22em; }
+
+  .split { display: grid; grid-template-columns: 5fr 6fr; gap: 4rem; align-items: start; }
+  .split .lead { font-size: 1.1875rem; color: var(--text); line-height: 1.7; margin-bottom: 1.5rem; }
+  .split p { color: var(--muted); margin-bottom: 1.25rem; max-width: 36em; }
+  .split p:last-child { margin-bottom: 0; }
 
   /* SERVICES */
-  .services { background: var(--offwhite); }
-  .services-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin-top: 2.5rem; }
-  .service-card { background: var(--white); border: 1px solid #DDE3EC; border-radius: 6px; padding: 1.75rem; transition: border-color 0.2s, box-shadow 0.2s; }
-  .service-card:hover { border-color: var(--cyan); box-shadow: 0 4px 20px rgba(0,174,239,0.08); }
-  .service-icon { width: 40px; height: 40px; background: rgba(0,174,239,0.1); border-radius: 4px; display: flex; align-items: center; justify-content: center; margin-bottom: 1.25rem; }
-  .service-icon svg { width: 20px; height: 20px; stroke: var(--cyan); fill: none; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
-  .service-card h3 { font-size: 1rem; font-weight: 600; color: var(--navy); margin-bottom: 0.625rem; line-height: 1.3; }
-  .service-card p { font-size: 0.875rem; color: #5A6E83; line-height: 1.7; }
+  .rows { margin-top: 3rem; }
+  .row { display: grid; grid-template-columns: 4fr 6fr auto; gap: 2.5rem; padding: 2rem 0; border-top: 1px solid var(--line); align-items: baseline; }
+  .row:last-child { border-bottom: 1px solid var(--line); }
+  .row h3 { font-size: 1.3125rem; font-weight: 600; letter-spacing: -0.01em; line-height: 1.3; }
+  .row p { color: var(--muted); max-width: 36em; }
 
-  /* CREDIBILITY */
-  .credibility { background: var(--navy); color: var(--white); }
-  .credibility .section-title { color: var(--white); }
-  .credibility .section-label { color: var(--cyan); }
-  .cred-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-top: 2.5rem; }
-  .cred-card { background: var(--navy-mid); border: 1px solid var(--border); border-radius: 6px; padding: 1.75rem; }
-  .cred-card h3 { font-size: 0.875rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--cyan); margin-bottom: 0.75rem; }
-  .cred-card p { font-size: 0.9rem; color: rgba(255,255,255,0.72); line-height: 1.75; }
-  .cred-full { grid-column: 1 / -1; }
+  /* BACKGROUND */
+  .defs { margin-top: 3rem; }
+  .def { display: grid; grid-template-columns: 4fr 8fr; gap: 2.5rem; padding: 2rem 0; border-top: 1px solid var(--line); }
+  .def:last-child { border-bottom: 1px solid var(--line); }
+  .def h3 { font-size: 1.1875rem; font-weight: 600; }
+  .def p { color: var(--muted); max-width: 42em; }
 
   /* DIFFERENTIATORS */
-  .differentiators { background: var(--white); }
-  .diff-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem; margin-top: 2.5rem; }
-  .diff-item { border-top: 2px solid var(--cyan); padding-top: 1.5rem; }
-  .diff-num { font-family: var(--font-display); font-size: 2.5rem; color: rgba(0,174,239,0.2); line-height: 1; margin-bottom: 0.75rem; }
-  .diff-item h3 { font-size: 1rem; font-weight: 600; color: var(--navy); margin-bottom: 0.75rem; line-height: 1.35; }
-  .diff-item p { font-size: 0.875rem; color: #5A6E83; line-height: 1.75; }
+  .diffs { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem 4rem; margin-top: 3rem; }
+  .diff { border-top: 1px solid var(--line); padding-top: 1.5rem; }
+  .diff h3 { font-size: 1.25rem; font-weight: 600; letter-spacing: -0.01em; line-height: 1.3; margin-bottom: 0.75rem; }
+  .diff p { color: var(--muted); max-width: 34em; }
 
-  /* CTA */
-  .cta-section { background: var(--steel); color: var(--white); text-align: center; padding: 4rem 1.5rem; }
-  .cta-section .section-title { color: var(--white); margin-bottom: 1rem; }
-  .cta-section p { color: rgba(255,255,255,0.78); font-size: 1rem; max-width: 520px; margin: 0 auto 2rem; line-height: 1.75; }
+  /* MID CTA */
+  .midcta { padding: 3rem 0; background: var(--panel); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+  .midcta .wrap { display: flex; align-items: center; justify-content: space-between; gap: 2rem; flex-wrap: wrap; }
+  .midcta p { font-size: clamp(1.25rem, 2.6vw, 1.75rem); font-weight: 600; letter-spacing: -0.01em; line-height: 1.3; }
+
+  /* HOW WE WORK */
+  .how-intro { color: var(--muted); max-width: 38em; margin-top: 1.25rem; }
+  .steps { list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); margin-top: 4rem; }
+  .steps li { position: relative; padding: 1.75rem 1.75rem 0 0; }
+  .steps li::before { content: ''; position: absolute; top: -5px; left: 0; width: 11px; height: 11px; border-radius: 50%; background: var(--cyan); }
+  .steps li::after { content: ''; position: absolute; top: 0; left: 11px; right: 0; height: 1px; background: var(--line); }
+  .steps li:last-child::after { display: none; }
+  .steps .n { display: block; color: var(--cyan); font-size: 0.9375rem; font-weight: 600; margin-bottom: 0.25rem; }
+  .steps h3 { font-size: 1.1875rem; font-weight: 600; margin-bottom: 0.5rem; line-height: 1.3; }
+  .steps p { color: var(--muted); font-size: 0.9375rem; line-height: 1.65; }
+
+  /* CLOSING */
+  .closing { padding: 7rem 0; border-top: 1px solid var(--line); }
+  .closing h2 { font-size: clamp(2rem, 4.4vw, 3.5rem); font-weight: 600; letter-spacing: -0.025em; line-height: 1.08; max-width: 14em; margin-bottom: 1.5rem; }
+  .closing p { color: var(--muted); max-width: 34em; margin-bottom: 2.25rem; font-size: 1.125rem; }
 
   /* FOOTER */
-  footer { background: var(--navy); color: var(--muted); text-align: center; padding: 2rem 1.5rem; font-size: 0.8125rem; border-top: 1px solid var(--border); }
-  footer a { color: var(--muted); text-decoration: none; }
+  footer { border-top: 1px solid var(--line); padding: 2.5rem 0 3rem; color: var(--muted); font-size: 0.9375rem; }
+  footer .wrap { display: flex; justify-content: space-between; gap: 2rem; flex-wrap: wrap; }
+  footer a { text-decoration: none; }
   footer a:hover { color: var(--cyan); }
+  footer p + p { margin-top: 0.25rem; }
 
-  /* MOBILE */
+
+  /* MOTION: arrow, row hover, stat rise */
+  .link .arr { display: inline-block; transition: transform 0.2s ease; }
+  .link:hover .arr, .link:focus-visible .arr { transform: translate(3px, -3px); }
+  .row { margin: 0 -1.5rem; padding-left: 1.5rem; padding-right: 1.5rem; transition: background 0.25s ease, color 0.25s ease; }
+  .row h3, .row p, .row .link { transition: color 0.25s ease, border-color 0.25s ease; }
+  @media (hover: hover) {
+    .row:hover { background: var(--panel); box-shadow: inset 3px 0 0 var(--cyan); }
+    .row:hover h3 { color: var(--cyan); }
+    .row:hover p { color: var(--text); }
+  }
+  .js .proof strong { opacity: 0; transform: translateY(18px); transition: opacity 0.7s ease, transform 0.7s ease; }
+  .js .proof.in strong { opacity: 1; transform: none; }
+  .js .proof p:nth-child(2) strong { transition-delay: 0.15s; }
+
+
+  /* CLIENT WALL (names as images) */
+  .wall { display: grid; grid-template-columns: repeat(3, 1fr); margin-top: 3rem; border-top: 1px solid var(--line); border-left: 1px solid var(--line); }
+  .wall-cell { border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 0.5rem 1rem; display: flex; align-items: center; }
+  .wall-cell img { display: block; width: 100%; height: auto; }
+  @media (max-width: 900px) { .wall { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 480px) { .wall { grid-template-columns: 1fr; } }
+
+
+  .wall-band { background: var(--panel); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+  .wall-band + .band { border-top: none; }
+
+  /* CLOSING GLOW AND ORBIT */
+  .closing { position: relative; overflow: hidden; background:
+    radial-gradient(ellipse 50% 90% at 88% 45%, rgba(41,199,255,0.26), transparent 66%),
+    radial-gradient(ellipse 45% 80% at 100% 105%, rgba(61,92,255,0.32), transparent 70%); }
+  .closing .wrap { position: relative; z-index: 1; }
+  .orbit { position: absolute; right: 8%; top: 50%; width: 340px; height: 340px; transform: translateY(-50%); pointer-events: none; }
+  .orbit::after { content: ''; position: absolute; inset: 132px; border-radius: 50%; background: radial-gradient(circle, rgba(41,199,255,0.9) 0%, rgba(41,199,255,0.25) 55%, transparent 72%); }
+  .orbit .ring { position: absolute; border: 1px solid rgba(233,239,246,0.32); border-radius: 50%; animation: spin 28s linear infinite; }
+  .orbit .r1 { inset: 0; }
+  .orbit .r2 { inset: 62px; animation-duration: 18s; animation-direction: reverse; }
+  .orbit .ring i { position: absolute; top: -5px; left: 50%; width: 10px; height: 10px; margin-left: -5px; border-radius: 50%; background: var(--cyan); box-shadow: 0 0 14px var(--cyan); }
+  .orbit .r2 i { top: auto; bottom: -5px; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  @media (max-width: 900px) { .orbit { display: none; } }
+
+
+  /* HERO MOTION (comparison version) */
+  .hero { position: relative; overflow: hidden; }
+  .hero .wrap { position: relative; z-index: 1; }
+  .motion-toggle { position: absolute; right: 1.5rem; bottom: 1rem; z-index: 2; background: rgba(10,27,48,0.6); color: var(--muted); border: 1px solid var(--line); border-radius: 3px; font: inherit; font-size: 0.8125rem; padding: 0.35rem 0.75rem; cursor: pointer; }
+  .motion-toggle:hover { color: var(--text); border-color: var(--cyan); }
+  .hero-canvas { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 0; }
+  .trace { position: relative; }
+  .pulse { position: absolute; top: -6px; left: 0; width: 12px; height: 12px; margin-left: -6px; border-radius: 50%; background: #fff; box-shadow: 0 0 16px 5px var(--cyan); opacity: 0; animation: pulseRun 12s ease-in-out 3s infinite; pointer-events: none; }
+  .hero.paused .pulse { animation-play-state: paused; }
+  @keyframes pulseRun {
+    0% { left: 0; opacity: 0; }
+    4% { left: 2%; opacity: 1; }
+    22% { left: 25%; opacity: 1; }
+    36% { left: 31%; opacity: 0.55; }
+    50% { left: 37%; opacity: 0.35; }
+    58% { left: 41%; opacity: 0.4; }
+    66% { left: 50%; opacity: 1; }
+    80% { left: 75%; opacity: 1; }
+    86% { left: 75%; opacity: 0; }
+    100% { left: 75%; opacity: 0; }
+  }
+  @media (max-width: 768px) { .pulse { display: none; } }
+  @media (prefers-reduced-motion: reduce) { .pulse { display: none; } .motion-toggle { display: none; } }
+
+
+  /* EXECUTION LINE MARKER (recurring signature) */
+  .xmark { display: flex; align-items: center; margin-bottom: 1.5rem; height: 14px; }
+  .xmark i { width: 10px; height: 10px; border-radius: 50%; border: 2px solid var(--line); background: var(--ink); flex-shrink: 0; }
+  .xmark b { width: 44px; height: 2px; background: var(--line); flex-shrink: 0; }
+  .xmark b.gap { background: none; height: 0; border-top: 2px dashed var(--line); }
+  .xmark.upto3 i:nth-of-type(-n+3), .xmark.all i { border-color: var(--cyan); background: var(--cyan); }
+  .xmark.upto3 b:nth-of-type(-n+2), .xmark.all b { background: var(--cyan); }
+  .xmark.upto3 b.gap, .xmark.all b.gap { height: 2px; border: none; background: var(--cyan); }
+  .xmark.at4 b.gap { height: 2px; border: none; background: var(--cyan); }
+  .xmark.at4 i:nth-of-type(4) { border-color: var(--cyan); background: var(--cyan); box-shadow: 0 0 10px rgba(41,199,255,0.6); }
+  .xmark.at4 b:nth-of-type(3) { background: var(--cyan); }
+  .xmark.stall i:nth-of-type(1), .xmark.stall i:nth-of-type(2), .xmark.stall i:nth-of-type(3), .xmark.stall i:nth-of-type(4) { border-color: var(--cyan); }
+  .xmark.stall b:nth-of-type(1), .xmark.stall b:nth-of-type(3) { background: var(--cyan); }
+  .xmark.stall b.gap { border-top-color: var(--amber); }
+
+  /* SERVICE AND CASE ROWS WITH IMAGES */
+  .row-media { grid-template-columns: 5fr 6fr; gap: 2.5rem; align-items: center; }
+  .row-img { display: block; border: 1px solid var(--line); border-radius: 4px; overflow: hidden; line-height: 0; background: var(--ink); }
+  .row-img img { width: 100%; height: auto; display: block; }
+  .row-body { display: flex; flex-direction: column; gap: 0.875rem; align-items: flex-start; }
+  .row-body p { max-width: 34em; }
+
+  /* PROOF FIGURES */
+  .figures { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.25rem; margin-top: 3rem; }
+  .figure { background: var(--panel); border: 1px solid var(--line); border-top: 3px solid var(--cyan); border-radius: 4px; padding: 1.5rem 1.5rem 1.75rem; }
+  .figure strong { display: block; font-size: clamp(2.25rem, 4vw, 3.25rem); font-weight: 600; letter-spacing: -0.03em; line-height: 1.05; color: var(--text); }
+  .figure strong span { color: var(--cyan); }
+  .figure p { margin-top: 0.75rem; color: var(--muted); font-size: 0.9375rem; line-height: 1.5; }
+  .figure-notes { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; margin-top: 2.5rem; }
+  .figure-notes h3 { font-size: 1.1875rem; font-weight: 600; margin-bottom: 0.5rem; }
+  .figure-notes p { color: var(--muted); max-width: 34em; }
+  @media (max-width: 900px) {
+    .row-media { grid-template-columns: 1fr; gap: 1.25rem; }
+    .figures { grid-template-columns: 1fr 1fr; }
+    .figure-notes { grid-template-columns: 1fr; gap: 1.75rem; }
+  }
+  @media (max-width: 480px) { .figures { grid-template-columns: 1fr; } }
+
+  /* ACCESSIBILITY */
+  :focus-visible { outline: 2px solid var(--cyan); outline-offset: 3px; border-radius: 2px; }
+  .skip-link { position: absolute; top: -100%; left: 1rem; background: var(--cyan); color: var(--ink); padding: 0.5rem 1rem; font-weight: 600; font-size: 0.875rem; border-radius: 0 0 4px 4px; text-decoration: none; z-index: 9999; transition: top 0.2s; }
+  .skip-link:focus { top: 0; }
+  main:focus { outline: none; }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .trace li::after { animation: none; }
+    .js .proof strong { opacity: 1; transform: none; transition: none; }
+    .link .arr, .row, .row h3, .row p, .row .link { transition: none; }
+    .orbit .ring { animation: none; }
+    .link:hover .arr { transform: none; }
+  }
+
+  /* TABLET AND MOBILE */
+  @media (max-width: 900px) {
+    .hero-main { grid-template-columns: 1fr; gap: 2.5rem; }
+    .proof { flex-direction: row; flex-wrap: wrap; gap: 2rem 3rem; padding-left: 0; border-left: none; padding-top: 1.75rem; border-top: 1px solid var(--line); }
+    .split { grid-template-columns: 1fr; gap: 2rem; }
+    .row { grid-template-columns: 1fr; gap: 0.75rem; }
+    .def { grid-template-columns: 1fr; gap: 0.5rem; }
+    .diffs { grid-template-columns: 1fr; }
+    .steps { grid-template-columns: 1fr 1fr; row-gap: 3rem; }
+    .steps li:nth-child(2)::after { display: none; }
+  }
+
   @media (max-width: 768px) {
     .nav-links { display: none; }
     .hamburger { display: flex; }
-    .vp-grid, .cred-grid, .diff-grid { grid-template-columns: 1fr; }
-    .services-grid { grid-template-columns: 1fr; }
-    .hero-stats { gap: 1.5rem; }
-    .cred-full { grid-column: 1; }
-    section { padding: 3rem 1.25rem; }
-    .hero { padding: 3rem 1.25rem; }
-  }
+    .hero { padding: 3.5rem 0 3.5rem; }
+    .band { padding: 4rem 0; }
+    .closing { padding: 4.5rem 0; }
+    .statement { padding: 3rem 0; }
 
-  /* ACCESSIBILITY */
-  :focus-visible {
-    outline: 2px solid var(--cyan);
-    outline-offset: 3px;
-    border-radius: 2px;
+    .trace { margin-top: 3.5rem; }
+    .trace ol { grid-template-columns: 1fr; }
+    .trace li { padding: 0 0 2.25rem 2rem; }
+    .trace li:last-child { padding-bottom: 0; }
+    .trace li::before { top: 0.45rem; left: 0; }
+    .trace li:nth-child(4)::before { top: 0.4rem; left: -1px; }
+    .trace li::after { top: 1.1rem; bottom: -0.4rem; left: 5px; right: auto; width: 2px; height: auto; transform-origin: center top; animation-name: drawY; }
+    .trace li:nth-child(2)::after { background: none; width: 0; height: auto; border-top: none; border-left: 2px dashed var(--amber); }
+    .trace li:nth-child(4)::after { display: none; }
+
+    .steps { grid-template-columns: 1fr; row-gap: 0; margin-top: 3rem; }
+    .steps li { padding: 0 0 2.25rem 2rem; }
+    .steps li::before { top: 0.45rem; }
+    .steps li::after { top: 1.1rem; bottom: -0.4rem; left: 5px; right: auto; width: 1px; height: auto; display: block; }
+    .steps li:nth-child(2)::after { display: block; }
+    .steps li:last-child::after { display: none; }
+    .midcta .wrap { flex-direction: column; align-items: flex-start; }
+    footer .wrap { flex-direction: column; }
   }
-  .skip-link {
-    position: absolute;
-    top: -100%;
-    left: 1rem;
-    background: var(--cyan);
-    color: var(--navy);
-    padding: 0.5rem 1rem;
-    font-weight: 600;
-    font-size: 0.875rem;
-    border-radius: 0 0 4px 4px;
-    text-decoration: none;
-    z-index: 9999;
-    transition: top 0.2s;
-  }
-  .skip-link:focus { top: 0; }
 </style>
+<script>document.documentElement.className += " js";</script>
 </head>
 <body>
 
+<a class="skip-link" href="#main-content">Skip to main content</a>
+
 <nav>
   <div class="nav-inner">
-    <a href="/" class="logo"><img src="logo.png" alt="OnBizness Group"></a>
-        <ul class="nav-links">
-      <li><a href="/" class="active">Home</a></li>
-      <li><a href="/case-studies">Case Studies</a></li>
-      <li><a href="/services">Services</a></li>
-      <li><a href="/about">About</a></li>
-      <li><a href="/contact" class="nav-cta">Get in Touch</a></li>
+    <a href="index.html" class="logo"><img src="logo.png" alt="OnBizness Group"></a>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="case-studies.html">Case Studies</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html" class="nav-cta">Get in Touch</a></li>
     </ul>
     <button class="hamburger" onclick="toggleMenu()" aria-label="Toggle menu" aria-expanded="false">
       <span></span><span></span><span></span>
@@ -254,50 +341,75 @@
 </nav>
 
 <div class="mobile-menu" id="mobileMenu">
-  <a href="/" class="active">Home</a>
-  <a href="/case-studies">Case Studies</a>
-  <a href="/services">Services</a>
-  <a href="/about">About</a>
-  <a href="/contact" class="mobile-cta">Get in Touch</a>
+  <a href="index.html" class="active">Home</a>
+  <a href="case-studies.html">Case Studies</a>
+  <a href="services.html">Services</a>
+  <a href="about.html">About</a>
+  <a href="contact.html" class="mobile-cta">Get in Touch</a>
 </div>
 
-<section class="hero" id="main-content">
-  <div class="hero-inner">
-    <div class="hero-eyebrow">Enterprise Strategy Execution</div>
-    <h1>Turning Vision Into Reality Through <em>Structured and Transparent Execution</em></h1>
-    <p class="hero-sub">We close the gap between what leadership decides and what teams deliver. Senior-led, hands-on, and accountable to outcomes, not slide decks. Trusted by Fidelity, Capital One, and Citi.</p>
-    <div style="display:flex; gap:1rem; flex-wrap:wrap; align-items:center;">
-      <a href="/contact" class="btn-primary">Schedule a Conversation</a>
-      <a href="/case-studies" style="display:inline-block;font-size:0.9375rem;font-weight:600;color:var(--cyan);text-decoration:none;padding:0.875rem 0;border-bottom:2px solid var(--cyan);transition:opacity 0.2s;" onmouseover="this.style.opacity='0.8'" onmouseout="this.style.opacity='1'">See Our Work &rsaquo;</a>
+<main id="main-content" tabindex="-1">
+
+<section class="hero">
+  <canvas class="hero-canvas" aria-hidden="true"></canvas>
+  <button class="motion-toggle" type="button" aria-pressed="false">Pause background motion</button>
+  <div class="wrap">
+    <div class="hero-main">
+    <div>
+    <p class="eyebrow">AI-Enabled Enterprise Transformation</p>
+    <h1>Turning Vision Into Reality Through Structured and Transparent Execution</h1>
+    <p class="sub">We close the gap between what leadership decides and what teams deliver. <span class="nw">Senior-led,</span> hands-on, and accountable to outcomes, not slide decks. Trusted by leaders at three of the largest U.S. financial institutions.</p>
+    <div class="actions">
+      <a href="contact.html#schedule" class="btn">Schedule a Conversation</a>
+      <a href="case-studies.html" class="link">See Our Work <span class="arr" aria-hidden="true">&#8599;</span></a>
     </div>
-    <div class="hero-stats">
-      <div class="stat-item">
-        <div class="stat-num">26<span>+</span></div>
-        <div class="stat-label">Years in operation</div>
-      </div>
-      <div class="stat-item">
-        <div class="stat-num">1,300<span>+</span></div>
-        <div class="stat-label">Agile teams enabled across two Fortune 500 financial institutions</div>
-      </div>
     </div>
+
+    <div class="proof">
+      <p><strong data-count="26" data-suffix="+">26+</strong>Years in operation</p>
+      <p><strong data-count="1300" data-suffix="+">1,300+</strong>Agile teams enabled across two Fortune 500 financial institutions</p>
+    </div>
+    </div>
+
+    <div class="trace" role="group" aria-label="How strategy reaches delivery. Most initiatives stall between priorities and teams, which is where OnBizness Group works.">
+      <span class="pulse" aria-hidden="true"></span>
+      <ol>
+        <li>
+          <h3>Strategy</h3>
+          <p>Leadership sets direction</p>
+        </li>
+        <li>
+          <h3>Priorities</h3>
+          <p>Portfolios and funding align</p>
+          <p class="gap-note">Most initiatives stall just after this step. This is where we work.</p>
+        </li>
+        <li>
+          <h3>Teams</h3>
+          <p>Work is planned and run</p>
+        </li>
+        <li>
+          <h3>Delivery</h3>
+          <p>Outcomes reach the business</p>
+        </li>
+      </ol>
+    </div>
+
   </div>
 </section>
 
+<section class="statement">
+  <div class="wrap">
+    <p>This is not advice from a slide deck.</p>
+  </div>
+</section>
 
-<!-- STATEMENT BANNER -->
-<div style="background: var(--steel); padding: 2.5rem 1.5rem; text-align: center;">
-  <p style="font-family: var(--font-display); font-size: clamp(1.5rem, 3vw, 2.25rem); color: var(--white); line-height: 1.3; max-width: 800px; margin: 0 auto;">This is not advice from a slide deck.</p>
-</div>
-
-<section class="value-prop">
-  <div class="section-inner">
-    <div class="section-label">Why OnBizness Group</div>
-    <h2 class="section-title">Most transformation initiatives fail in the space between strategy and execution. That is exactly where we work.</h2>
-    <div class="vp-grid">
-      <div class="vp-callout">
-        <p>OnBizness Group helps leaders close the distance between intent and execution. We work with executives and transformation leaders to build the clarity, alignment, and accountability needed to carry strategic priorities through to delivery, from the outset and when change is already underway.</p>
-      </div>
-      <div class="vp-aside">
+<section class="band">
+  <div class="wrap">
+    <div class="split">
+      <div><div class="xmark stall" aria-hidden="true"><i></i><b></b><i></i><b class="gap"></b><i></i><b></b><i></i></div>
+      <h2>Most transformation initiatives fail in the space between strategy and execution. That is exactly where we work.</h2></div>
+      <div>
+        <p class="lead">OnBizness Group helps leaders close the distance between intent and execution. We work with executives and transformation leaders to build the clarity, alignment, and accountability needed to carry strategic priorities through to delivery, from the outset and when change is already underway.</p>
         <p>We assess the current state, align teams around shared priorities, and establish the decision-making rhythms and governance required to sustain progress.</p>
         <p>You work directly with experienced transformation leaders throughout the engagement, not a sales partner at the outset and a handoff to junior associates once the work begins.</p>
       </div>
@@ -305,133 +417,179 @@
   </div>
 </section>
 
-<section class="services">
-  <div class="section-inner">
-    <div class="section-label">What We Do</div>
-    <h2 class="section-title">A complete transformation practice, senior led start to finish.</h2>
-    <div class="services-grid">
-      <div class="service-card">
-        <div class="service-icon"><svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg></div>
-        <h3>Enterprise Transformation Enablement</h3>
-        <p>We bridge the gap between strategic direction and delivery. Governance structures, program frameworks, and portfolio visibility that turn priorities into measurable results.</p>
-        <a href="/services#ete" style="display:inline-block;margin-top:1rem;font-size:0.875rem;font-weight:600;color:#00AEEF;text-decoration:none;">Learn More &rsaquo;</a>
+<section class="band wall-band">
+  <div class="wrap">
+    <h2>Organizations we have served.</h2>
+    <div class="wall" role="img" aria-label="Six selected client organizations, shown as images">
+      <div class="wall-cell"><img src="wall/c1.png" alt="" width="400" height="150" loading="lazy"></div>
+      <div class="wall-cell"><img src="wall/c2.png" alt="" width="400" height="150" loading="lazy"></div>
+      <div class="wall-cell"><img src="wall/c3.png" alt="" width="400" height="150" loading="lazy"></div>
+      <div class="wall-cell"><img src="wall/c4.png" alt="" width="400" height="150" loading="lazy"></div>
+      <div class="wall-cell"><img src="wall/c5.png" alt="" width="400" height="150" loading="lazy"></div>
+      <div class="wall-cell"><img src="wall/c6.png" alt="" width="400" height="150" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+<div class="xmark all" aria-hidden="true"><i></i><b></b><i></i><b class="gap"></b><i></i><b></b><i></i></div>
+    <h2>A complete transformation practice, from first assessment to final delivery.</h2>
+    <div class="rows">
+      <article class="row row-media">
+        <a class="row-img" href="services.html#ete" tabindex="-1" aria-hidden="true"><img src="tab-transformation-m.jpg" alt="" width="900" height="360" loading="lazy"></a>
+        <div class="row-body">
+          <h3>Enterprise Transformation Enablement</h3>
+          <p>We bridge the gap between strategic direction and delivery. Governance structures, program frameworks, and portfolio visibility that turn priorities into measurable results.</p>
+          <a href="services.html#ete" class="link">Learn More <span class="arr" aria-hidden="true">&#8599;</span></a>
+        </div>
+      </article>
+      <article class="row row-media">
+        <a class="row-img" href="services.html#ai" tabindex="-1" aria-hidden="true"><img src="automation-banner-m.jpg" alt="" width="900" height="360" loading="lazy"></a>
+        <div class="row-body">
+          <h3>Intelligent Automation &amp; AI-Enabled Advisory</h3>
+          <p>We move organizations from AI awareness to practical deployment. Process assessment, use case prioritization, ROI modeling, and implementation roadmaps grounded in how AI agents work.</p>
+          <a href="services.html#ai" class="link">Learn More <span class="arr" aria-hidden="true">&#8599;</span></a>
+        </div>
+      </article>
+      <article class="row row-media">
+        <a class="row-img" href="services.html#apg" tabindex="-1" aria-hidden="true"><img src="governance-banner-m.jpg" alt="" width="900" height="360" loading="lazy"></a>
+        <div class="row-body">
+          <h3>Agile Portfolio Governance</h3>
+          <p>Structure and visibility across dozens of teams and portfolios. Governance that connects executive decisions to team execution, with measurement frameworks that tell leadership whether the right work is getting done.</p>
+          <a href="services.html#apg" class="link">Learn More <span class="arr" aria-hidden="true">&#8599;</span></a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+<div class="xmark upto3" aria-hidden="true"><i></i><b></b><i></i><b class="gap"></b><i></i><b></b><i></i></div>
+    <h2>See how it works in practice.</h2>
+    <div class="rows">
+      <article class="row row-media">
+        <a class="row-img" href="case-studies.html#case1" tabindex="-1" aria-hidden="true"><img src="diagram-hierarchy.svg" alt="" width="900" height="520" loading="lazy"></a>
+        <div class="row-body">
+          <h3>700 teams connected. Strategy visible from the boardroom to the backlog.</h3>
+          <p>A large enterprise needed more than a technical deployment. We provided the framework, preparation, and coaching that connected team-level delivery to enterprise strategy across 700 teams and 6 domains.</p>
+          <a href="case-studies.html#case1" class="link">Read the case study <span class="arr" aria-hidden="true">&#8599;</span></a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+<div class="xmark at4" aria-hidden="true"><i></i><b></b><i></i><b class="gap"></b><i></i><b></b><i></i></div>
+    <h2>26 years of enterprise delivery. Built, not borrowed.</h2>
+    <div class="figures">
+      <div class="figure"><strong>26</strong><p>Years of continuous operation, since 2000, after senior roles at IBM and KPMG.</p></div>
+      <div class="figure"><strong>$1.2B<span>+</span></strong><p>In annual revenue driven by a daily data product our principal's organization delivered.</p></div>
+      <div class="figure"><strong>94<span>%</span></strong><p>Reduction in critical incidents in that mission-critical operation.</p></div>
+      <div class="figure"><strong>100<span>%</span></strong><p>Of delivery commitments met across thousands of daily outputs.</p></div>
+    </div>
+    <div class="figure-notes">
+      <div>
+        <h3>Mission-critical operations</h3>
+        <p>For nearly a decade, our principal led the service delivery organization behind a daily data product for one of the world's most recognized measurement companies. Accuracy was non-negotiable. Delivery windows were fixed.</p>
       </div>
-      <div class="service-card">
-        <div class="service-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/></svg></div>
-        <h3>Intelligent Automation &amp; AI-Enabled Advisory</h3>
-        <p>We move organizations from AI awareness to practical deployment. Process assessment, use case prioritization, ROI modeling, and implementation roadmaps grounded in how AI agents actually work.</p>
-        <a href="/services#ai" style="display:inline-block;margin-top:1rem;font-size:0.875rem;font-weight:600;color:#00AEEF;text-decoration:none;">Learn More &rsaquo;</a>
-      </div>
-      <div class="service-card">
-        <div class="service-icon"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg></div>
-        <h3>Agile Portfolio Governance</h3>
-        <p>Structure and visibility across dozens of teams and portfolios. Governance that connects executive decisions to team execution, with measurement frameworks that tell leadership whether the right work is getting done.</p>
-        <a href="/services#apg" style="display:inline-block;margin-top:1rem;font-size:0.875rem;font-weight:600;color:#00AEEF;text-decoration:none;">Learn More &rsaquo;</a>
+      <div>
+        <h3>Client experience</h3>
+        <p>We have delivered engagements across financial services, professional services, tax services, and manufacturing, with particular depth in financial services transformation at three of the largest institutions in the United States.</p>
       </div>
     </div>
   </div>
 </section>
 
-<section class="credibility">
-  <div class="section-inner">
-    <div class="section-label">Our Background</div>
-    <h2 class="section-title">26 years of enterprise delivery. Built, not borrowed.</h2>
-    <div class="cred-grid">
-      <div class="cred-card">
-        <h3>Founded 2000</h3>
-        <p>OnBizness Group has operated continuously since 2000. Before founding the firm, our background includes senior leadership roles at IBM and KPMG, building international consulting practices and delivering enterprise implementations at global scale.</p>
-      </div>
-      <div class="cred-card">
-        <h3>Mission-Critical Operations</h3>
-        <p>For nearly a decade, OnBizness Group's principal led the service delivery organization responsible for producing a daily data product that drove over $1.2 billion in annual revenue for one of the world's most recognized measurement companies. Accuracy was non-negotiable. Delivery windows were fixed. The result was a 94 percent reduction in critical incidents and 100 percent achievement of delivery commitments across thousands of daily outputs.</p>
-      </div>
-      <div class="cred-card cred-full">
-        <h3>Client Experience</h3>
-        <p>OnBizness Group has delivered engagements for Citi, Capital One, Fidelity Investments, PricewaterhouseCoopers, Xpitax, and Masco Corporation. Our work has spanned intelligent automation assessments, enterprise agile transformation, portfolio governance, program management, and custom software development across financial services, professional services, tax services, and manufacturing. We bring particular depth in financial services transformation, with engagements at three of the largest institutions in the United States.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="differentiators">
-  <div class="section-inner">
-    <div class="section-label">What Makes Us Different</div>
-    <h2 class="section-title">Four things most consulting firms cannot say.</h2>
-    <div class="diff-grid">
-      <div class="diff-item">
-        <div class="diff-num">01</div>
+<section class="band">
+  <div class="wrap">
+    <h2>Four things most consulting firms cannot say.</h2>
+    <div class="diffs">
+      <div class="diff">
         <h3>Hands-on builder and C-suite advisor</h3>
         <p>OnBizness Group has written production code, built commercial software products, executed SQL queries against enterprise data platforms, and delivered executive briefings to CTOs and COOs at major financial institutions, often in the same engagement. Most strategy consultants can do one. Few can do both.</p>
       </div>
-      <div class="diff-item">
-        <div class="diff-num">02</div>
-        <h3>Senior led, start to finish</h3>
+      <div class="diff">
+        <h3>Senior-led, start to finish</h3>
         <p>The person who scopes your engagement is the person delivering it. No staffing down to a bench of junior consultants partway through the work. What you see in the first conversation is what you get throughout the engagement.</p>
       </div>
-      <div class="diff-item">
-        <div class="diff-num">03</div>
+      <div class="diff">
         <h3>Breadth without shallowness</h3>
         <p>26 years of continuous experience across financial services, technology, consumer goods, and more means OnBizness Group brings pattern recognition from outside your industry. We do not apply a single vertical playbook everywhere.</p>
       </div>
-      <div class="diff-item">
-        <div class="diff-num">04</div>
+      <div class="diff">
         <h3>Bilingual delivery in English and Spanish</h3>
-        <p>For organizations with Latin American operations, nearshore delivery relationships, or Spanish-speaking leadership, OnBizness Group delivers fully in both English and Spanish. No interpreter. No translation lag. Senior-level fluency across both languages.</p>
+        <p>For organizations with Latin American operations, nearshore delivery relationships, or Spanish speaking leadership, OnBizness Group delivers fully in both English and Spanish. No interpreter. No translation lag. Senior level fluency across both languages.</p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- INTERMEDIATE CTA -->
-<div style="background:var(--navy);padding:2.5rem 1.5rem;text-align:center;">
-  <div style="max-width:1100px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1.5rem;">
-    <p style="font-family:var(--font-display);font-size:clamp(1.25rem,2.5vw,1.75rem);color:var(--white);line-height:1.3;text-align:left;">Ready to talk about your transformation challenge?</p>
-    <a href="/contact" style="display:inline-block;background:var(--cyan);color:var(--navy);font-weight:600;font-size:0.9375rem;padding:0.875rem 2rem;border-radius:4px;text-decoration:none;white-space:nowrap;flex-shrink:0;">Schedule a Conversation</a>
-  </div>
-</div>
-
-<!-- HOW AN ENGAGEMENT WORKS -->
-<section style="background:var(--offwhite);padding:4rem 1.5rem;">
-  <div class="section-inner">
-    <div class="section-label">How We Work</div>
-    <h2 class="section-title">What to expect when you engage OnBizness Group.</h2>
-    <p style="font-size:1rem;color:#3D5166;max-width:640px;line-height:1.8;margin-bottom:3rem;">Every engagement follows the same principle: senior involvement from the first conversation through to delivery. Here is what the process typically looks like. <a href="/engagement-overview" target="_blank" style="color:var(--cyan);font-weight:600;text-decoration:none;">Download a one-page overview &rsaquo;</a></p>
-    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;">
-      <div style="background:var(--white);border:1px solid #DDE3EC;border-radius:6px;padding:1.75rem;position:relative;">
-        <div style="font-family:var(--font-display);font-size:2.5rem;color:rgba(0,174,239,0.15);line-height:1;margin-bottom:0.75rem;">01</div>
-        <h3 style="font-size:1rem;font-weight:600;color:var(--navy);margin-bottom:0.625rem;line-height:1.3;">Discovery Conversation</h3>
-        <p style="font-size:0.875rem;color:#5A6E83;line-height:1.7;">A 30-minute call to understand your situation, the problem you are trying to solve, and whether OnBizness Group is the right fit. No pitch. Direct conversation.</p>
-      </div>
-      <div style="background:var(--white);border:1px solid #DDE3EC;border-radius:6px;padding:1.75rem;">
-        <div style="font-family:var(--font-display);font-size:2.5rem;color:rgba(0,174,239,0.15);line-height:1;margin-bottom:0.75rem;">02</div>
-        <h3 style="font-size:1rem;font-weight:600;color:var(--navy);margin-bottom:0.625rem;line-height:1.3;">Scope and Approach</h3>
-        <p style="font-size:0.875rem;color:#5A6E83;line-height:1.7;">If there is a fit, we define the engagement scope, delivery approach, and expected outcomes. You receive a clear picture of what the work involves before any commitment is made.</p>
-      </div>
-      <div style="background:var(--white);border:1px solid #DDE3EC;border-radius:6px;padding:1.75rem;">
-        <div style="font-family:var(--font-display);font-size:2.5rem;color:rgba(0,174,239,0.15);line-height:1;margin-bottom:0.75rem;">03</div>
-        <h3 style="font-size:1rem;font-weight:600;color:var(--navy);margin-bottom:0.625rem;line-height:1.3;">Senior-Led Delivery</h3>
-        <p style="font-size:0.875rem;color:#5A6E83;line-height:1.7;">The engagement is led by the same principal who scoped it. No handoffs. Direct involvement at every stage from assessment through execution and reporting.</p>
-      </div>
-      <div style="background:var(--white);border:1px solid #DDE3EC;border-radius:6px;padding:1.75rem;">
-        <div style="font-family:var(--font-display);font-size:2.5rem;color:rgba(0,174,239,0.15);line-height:1;margin-bottom:0.75rem;">04</div>
-        <h3 style="font-size:1rem;font-weight:600;color:var(--navy);margin-bottom:0.625rem;line-height:1.3;">Measurable Outcomes</h3>
-        <p style="font-size:0.875rem;color:#5A6E83;line-height:1.7;">Every engagement is structured around outcomes that can be measured. We define what success looks like at the outset and hold ourselves accountable to it throughout.</p>
-      </div>
-    </div>
+<section class="midcta">
+  <div class="wrap">
+    <p>Ready to talk about your transformation challenge?</p>
+    <a href="contact.html#schedule" class="btn">Schedule a Conversation</a>
   </div>
 </section>
 
-<section class="cta-section" id="contact">
-  <div class="section-inner">
-    <h2 class="section-title">Let's talk about where the gap is.</h2>
+<section class="band">
+  <div class="wrap">
+    <h2>What to expect when you engage OnBizness Group.</h2>
+    <p class="how-intro">Every engagement follows the same principle: senior involvement from the first conversation through to delivery. Here is what the process typically looks like. <a href="engagement-overview.html" target="_blank" rel="noopener" class="link">Download a one-page overview <span class="arr" aria-hidden="true">&#8599;</span></a></p>
+    <ol class="steps">
+      <li>
+        <span class="n">Step 1</span>
+        <h3>Discovery Conversation</h3>
+        <p>A 30-minute call to understand your situation, the problem you are trying to solve, and whether OnBizness Group is the right fit. No pitch. Direct conversation.</p>
+      </li>
+      <li>
+        <span class="n">Step 2</span>
+        <h3>Scope and Approach</h3>
+        <p>If there is a fit, we define the engagement scope, delivery approach, and expected outcomes. You receive a clear picture of what the work involves before any commitment is made.</p>
+      </li>
+      <li>
+        <span class="n">Step 3</span>
+        <h3>Principal-Led Delivery</h3>
+        <p>The engagement is led by the same principal who scoped it. No handoffs. Direct involvement at every stage from assessment through execution and reporting.</p>
+      </li>
+      <li>
+        <span class="n">Step 4</span>
+        <h3>Measurable Outcomes</h3>
+        <p>Every engagement is structured around outcomes that can be measured. We define what success looks like at the outset and hold ourselves accountable to it throughout.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="closing" id="contact">
+  <div class="orbit" aria-hidden="true"><span class="ring r1"><i></i></span><span class="ring r2"><i></i></span></div>
+  <div class="wrap">
+    <div class="xmark stall" aria-hidden="true"><i></i><b></b><i></i><b class="gap"></b><i></i><b></b><i></i></div>
+    <h2>Let's talk about where the gap is.</h2>
     <p>Every transformation stalls somewhere between strategy and execution. If you're not sure exactly where yours is, that's a good place to start the conversation.</p>
-    <a href="/contact" class="btn-primary">Start the Conversation</a>
+    <a href="contact.html#schedule" class="btn">Schedule a Conversation</a>
   </div>
 </section>
+
+</main>
 
 <footer>
-  <p>© 2026 OnBizness Group &nbsp;·&nbsp; Odessa, FL &nbsp;·&nbsp; <a href="tel:+18133347932">(813) 334-7932</a> &nbsp;·&nbsp; <a href="mailto:contact@onbiznessgroup.com">contact@onbiznessgroup.com</a></p>
-  <p style="margin-top:0.5rem; font-size:0.75rem;">Senior Led. Hands On. Enterprise Ready.</p>
+  <div class="wrap">
+    <div>
+      <p>&copy; 2026 OnBizness Group</p>
+      <p>Odessa, FL</p>
+    </div>
+    <div>
+      <p><a href="tel:+18133347932">(813) 334-7932</a></p>
+      <p><a href="mailto:contact@onbiznessgroup.com">contact@onbiznessgroup.com</a></p>
+    </div>
+    <div>
+      <p>Senior Led. Hands On. Enterprise Ready.</p>
+    </div>
+  </div>
 </footer>
 
 <script>
@@ -450,8 +608,121 @@
       menu.classList.remove('open');
       btn.classList.remove('open');
       document.body.style.overflow = '';
+      btn.setAttribute('aria-expanded', 'false');
     }
   });
+
+  (function () {
+    var proof = document.querySelector('.proof');
+    if (!proof) return;
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    function fmt(n) { return n.toLocaleString('en-US'); }
+    function run() {
+      proof.classList.add('in');
+      if (reduce) return;
+      proof.querySelectorAll('strong[data-count]').forEach(function (el) {
+        var end = parseInt(el.getAttribute('data-count'), 10), suffix = el.getAttribute('data-suffix') || '';
+        var start = null, dur = 1400;
+        function tick(t) {
+          if (start === null) start = t;
+          var k = Math.min((t - start) / dur, 1), e = 1 - Math.pow(1 - k, 3);
+          el.textContent = fmt(Math.round(end * e)) + suffix;
+          if (k < 1) requestAnimationFrame(tick);
+        }
+        el.textContent = '0' + suffix;
+        requestAnimationFrame(tick);
+      });
+    }
+    if ('IntersectionObserver' in window) {
+      var io = new IntersectionObserver(function (en) {
+        if (en[0].isIntersecting) { io.disconnect(); run(); }
+      }, { threshold: 0.4 });
+      io.observe(proof);
+    } else { run(); }
+  })();
+
+  (function () {
+    var hero = document.querySelector('.hero');
+    var cv = hero.querySelector('.hero-canvas');
+    var btn = hero.querySelector('.motion-toggle');
+    var ctx = cv.getContext('2d');
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var w = 0, h = 0, dpr = Math.min(window.devicePixelRatio || 1, 1.5);
+    var nodes = [], dots = [], running = false, visible = true, userPaused = false, last = 0;
+    function rnd(a, b) { return a + Math.random() * (b - a); }
+    function setup() {
+      var r = hero.getBoundingClientRect();
+      w = r.width; h = r.height;
+      cv.width = w * dpr; cv.height = h * dpr;
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      var n = Math.max(26, Math.min(64, Math.round(w * h / 18000)));
+      nodes = []; dots = [];
+      for (var i = 0; i < n; i++) nodes.push({ x: rnd(0, w), y: rnd(0, h), vx: rnd(-9, 9), vy: rnd(-9, 9), r: rnd(1.1, 2.1) });
+      for (var j = 0; j < 12; j++) dots.push({ x: rnd(0, w), y: rnd(0, h), vx: rnd(-6, 6), vy: rnd(-6, 6), r: rnd(10, 30), a: rnd(0.05, 0.12) });
+    }
+    function weight(x) { return 0.3 + 0.7 * Math.min(1, x / w); }
+    function draw() {
+      ctx.clearRect(0, 0, w, h);
+      var i, j, a, b, d, al;
+      for (i = 0; i < dots.length; i++) {
+        a = dots[i];
+        var g = ctx.createRadialGradient(a.x, a.y, 0, a.x, a.y, a.r);
+        al = a.a * weight(a.x);
+        g.addColorStop(0, 'rgba(41,199,255,' + al + ')'); g.addColorStop(1, 'rgba(41,199,255,0)');
+        ctx.fillStyle = g; ctx.beginPath(); ctx.arc(a.x, a.y, a.r, 0, 6.2832); ctx.fill();
+      }
+      ctx.lineWidth = 1;
+      for (i = 0; i < nodes.length; i++) {
+        a = nodes[i];
+        for (j = i + 1; j < nodes.length; j++) {
+          b = nodes[j];
+          d = Math.hypot(a.x - b.x, a.y - b.y);
+          if (d < 150) {
+            al = 0.3 * (1 - d / 150) * weight((a.x + b.x) / 2);
+            ctx.strokeStyle = 'rgba(92,200,240,' + al + ')';
+            ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
+          }
+        }
+      }
+      for (i = 0; i < nodes.length; i++) {
+        a = nodes[i];
+        ctx.fillStyle = 'rgba(160,225,250,' + (0.75 * weight(a.x)) + ')';
+        ctx.beginPath(); ctx.arc(a.x, a.y, a.r, 0, 6.2832); ctx.fill();
+      }
+    }
+    function step(t) {
+      if (!running) return;
+      var dt = Math.min((t - last) / 1000, 0.1); last = t;
+      var arr = nodes.concat(dots);
+      for (var i = 0; i < arr.length; i++) {
+        var p = arr[i];
+        p.x += p.vx * dt; p.y += p.vy * dt;
+        if (p.x < -20) p.x = w + 20; if (p.x > w + 20) p.x = -20;
+        if (p.y < -20) p.y = h + 20; if (p.y > h + 20) p.y = -20;
+      }
+      draw();
+      requestAnimationFrame(step);
+    }
+    function update() {
+      var should = !reduce && visible && !userPaused && !document.hidden;
+      if (should && !running) { running = true; last = performance.now(); requestAnimationFrame(step); }
+      if (!should) running = false;
+      hero.classList.toggle('paused', userPaused || !visible);
+    }
+    setup(); draw();
+    window.addEventListener('resize', function () { setup(); draw(); });
+    document.addEventListener('visibilitychange', update);
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function (e) { visible = e[0].isIntersecting; update(); }, { threshold: 0 }).observe(hero);
+    }
+    btn.addEventListener('click', function () {
+      userPaused = !userPaused;
+      btn.setAttribute('aria-pressed', userPaused ? 'true' : 'false');
+      btn.textContent = userPaused ? 'Play background motion' : 'Pause background motion';
+      update();
+    });
+    update();
+  })();
 </script>
 
 </body>

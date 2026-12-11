@@ -1,4 +1,4 @@
 User-agent: *
-Allow: /
+Disallow: /wall/
 
 Sitemap: https://onbiznessgroup.com/sitemap.xml

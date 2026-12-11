@@ -3,62 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="description" content="OnBizness Group offers three focused consulting practice areas: Enterprise Transformation Enablement, Intelligent Automation and AI Advisory, and Agile Portfolio Governance. Senior led, hands on, no handoffs.">
+<link rel="canonical" href="https://onbiznessgroup.com/services.html">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Services | OnBizness Group</title>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=DM+Serif+Display&display=swap" rel="stylesheet">
-
-<link rel="canonical" href="https://onbiznessgroup.com/services">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="OnBizness Group">
-<meta property="og:title" content="Services | OnBizness Group">
-<meta property="og:description" content="Enterprise transformation, intelligent automation and AI advisory, and agile portfolio governance for large organizations.">
-<meta property="og:url" content="https://onbiznessgroup.com/services">
-<meta name="twitter:card" content="summary">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "ItemList",
-  "name": "OnBizness Group Consulting Services",
-  "itemListElement": [
-    {
-      "@type": "ListItem",
-      "position": 1,
-      "item": {
-        "@type": "Service",
-        "name": "Enterprise Transformation Enablement",
-        "provider": {
-          "@id": "https://onbiznessgroup.com/#organization"
-        },
-        "description": "Governance structures, program frameworks and reporting rhythms that connect strategic direction to day to day execution."
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 2,
-      "item": {
-        "@type": "Service",
-        "name": "Intelligent Automation and AI Advisory",
-        "provider": {
-          "@id": "https://onbiznessgroup.com/#organization"
-        },
-        "description": "Process assessment, use case prioritization, ROI modeling and implementation roadmaps for practical AI and automation deployment."
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 3,
-      "item": {
-        "@type": "Service",
-        "name": "Agile Portfolio Governance",
-        "provider": {
-          "@id": "https://onbiznessgroup.com/#organization"
-        },
-        "description": "Portfolio structure and visibility across dozens of teams, connecting executive decisions to team level execution at scale."
-      }
-    }
-  ]
-}
-</script>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -397,19 +345,20 @@
   }
   .skip-link:focus { top: 0; }
 </style>
+<link rel="stylesheet" href="inner-dark.css">
 </head>
 <body>
 
 <!-- NAV -->
 <nav>
   <div class="nav-inner">
-    <a href="/" class="logo"><img src="logo.png" alt="OnBizness Group"></a>
+    <a href="index.html" class="logo"><img src="logo.png" alt="OnBizness Group"></a>
         <ul class="nav-links">
-      <li><a href="/">Home</a></li>
-      <li><a href="/case-studies">Case Studies</a></li>
-      <li><a href="/services" class="active">Services</a></li>
-      <li><a href="/about">About</a></li>
-      <li><a href="/contact" class="nav-cta">Get in Touch</a></li>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="case-studies.html">Case Studies</a></li>
+      <li><a href="services.html" class="active">Services</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html" class="nav-cta">Get in Touch</a></li>
     </ul>
     <button class="hamburger" onclick="toggleMenu()" aria-label="Toggle menu" aria-expanded="false">
       <span></span><span></span><span></span>
@@ -418,18 +367,18 @@
 </nav>
 
 <div class="mobile-menu" id="mobileMenu">
-  <a href="/">Home</a>
-  <a href="/case-studies">Case Studies</a>
-  <a href="/services" class="active">Services</a>
-  <a href="/about">About</a>
-  <a href="/contact" class="mobile-cta">Get in Touch</a>
+  <a href="index.html">Home</a>
+  <a href="case-studies.html">Case Studies</a>
+  <a href="services.html" class="active">Services</a>
+  <a href="about.html">About</a>
+  <a href="contact.html" class="mobile-cta">Get in Touch</a>
 </div>
 
 <!-- PAGE HEADER -->
 <section class="page-header">
   <div class="page-header-inner">
     <div class="page-eyebrow">What We Do</div>
-    <h1>Services built around the problems that actually slow transformation down.</h1>
+    <h1>Services built around the problems that slow transformation down.</h1>
     <p>Three focused practice areas, each grounded in hands-on experience across large-scale enterprise environments and complex, high-stakes transformation programs.</p>
     <p style="font-size:0.9375rem;color:var(--muted);margin-top:0.75rem;line-height:1.75;">Program management, business process improvement, and change management are delivered as integral components of each practice area rather than standalone services.</p>
   </div>
@@ -439,23 +388,23 @@
 <div class="tabs-section">
 
   <div class="tab-nav-wrapper">
-    <div class="tab-nav">
-    <button class="tab-btn active" onclick="showTab('ete')" aria-label="View Enterprise Transformation Enablement service">Transformation</button>
-    <button class="tab-btn" onclick="showTab('ai')" aria-label="View Intelligent Automation and AI Advisory service">Automation &amp; AI</button>
-    <button class="tab-btn" onclick="showTab('apg')" aria-label="View Agile Portfolio Governance service">Portfolio Governance</button>
+    <div class="tab-nav" role="tablist" aria-label="Services">
+    <button class="tab-btn active" id="tabbtn-ete" role="tab" aria-selected="true" aria-controls="tab-ete" tabindex="0" onclick="showTab('ete')">Transformation</button>
+    <button class="tab-btn" id="tabbtn-ai" role="tab" aria-selected="false" aria-controls="tab-ai" tabindex="-1" onclick="showTab('ai')">Automation &amp; AI</button>
+    <button class="tab-btn" id="tabbtn-apg" role="tab" aria-selected="false" aria-controls="tab-apg" tabindex="-1" onclick="showTab('apg')">Portfolio Governance</button>
   </div>
   </div>
 
   <!-- TAB 1: Enterprise Transformation Enablement -->
-  <div class="tab-panel active" id="tab-ete">
-    <div class="tab-banner" style="background: linear-gradient(to right, rgba(11,31,58,0.30) 30%, rgba(11,31,58,0.08) 100%), url('tab-transformation.jpg') center center / cover no-repeat; height: 220px; border-radius: 6px; margin-bottom: 2rem;"></div>
+  <div class="tab-panel active" id="tab-ete" role="tabpanel" aria-labelledby="tabbtn-ete">
+    <div class="tab-banner tab-banner-photo" aria-hidden="true" style="background: url('tab-transformation.jpg') center center / cover no-repeat; height: 300px; margin-bottom: 2rem;"></div>
     <div class="service-layout">
       <div class="service-left">
         <h2>Enterprise Transformation Enablement</h2>
-        <p>Most transformation initiatives have clear ambitions and capable teams. What they often lack is the connective tissue between strategic direction and day-to-day execution. Priorities shift without notice, dependencies go unmanaged, and leadership loses visibility into whether the most important work is actually moving forward.</p>
+        <p>Most transformation initiatives have clear ambitions and capable teams. What they often lack is the connective tissue between strategic direction and day-to-day execution. Priorities shift without notice, dependencies go unmanaged, and leadership loses visibility into whether the most important work is moving forward.</p>
         <p>We work with organizations to build that connective tissue. That means establishing governance structures that hold, program frameworks that create accountability without bureaucracy, and reporting rhythms that give leadership a clear and honest picture of progress, risk, and decision points.</p>
-        <p>Our work spans the full lifecycle of complex initiatives, from initial program structure and stakeholder alignment through execution oversight, change management, and sustainable delivery. We engage from the outset and when transformation is already underway and needs to be stabilized.</p>
-        <a href="/contact" class="btn-primary">Discuss Your Program</a>
+        <p>Our work spans the full lifecycle of complex initiatives, from initial program structure and stakeholder alignment through execution oversight, change management, and sustainable delivery. We engage from the outset and when transformation is already underway and needs to be stabilized. <a href="case-studies.html#case1" style="color:var(--cyan);font-weight:600;text-decoration:none;">See it in practice &rsaquo;</a></p>
+        <a href="contact.html#schedule" class="btn-primary">Schedule a Conversation</a>
       </div>
       <div class="service-right">
         <div class="info-card">
@@ -478,6 +427,10 @@
           </ul>
         </div>
         <div class="info-card">
+          <h3>The First 30 Days</h3>
+          <p>We assess how your programs are structured and governed today, then agree on the priorities, decision points, and reporting rhythm that leadership needs to see.</p>
+        </div>
+        <div class="info-card">
           <h3>Outcomes</h3>
           <ul>
             <li>Leadership visibility from strategy to team-level execution</li>
@@ -491,15 +444,15 @@
   </div>
 
   <!-- TAB 2: Intelligent Automation & AI Advisory -->
-  <div class="tab-panel" id="tab-ai">
-    <div class="tab-banner" style="background: linear-gradient(to right, rgba(11,31,58,0.30) 30%, rgba(11,31,58,0.08) 100%), url('tab-automation.jpg') center center / cover no-repeat; height: 220px; border-radius: 6px; margin-bottom: 2rem;"></div>
+  <div class="tab-panel" id="tab-ai" role="tabpanel" aria-labelledby="tabbtn-ai">
+    <div class="tab-banner tab-banner-auto" aria-hidden="true" style="background: url('automation-banner.jpg') center center / cover no-repeat; height: 300px; margin-bottom: 2rem;"></div>
     <div class="service-layout">
       <div class="service-left">
         <h2>Intelligent Automation &amp; AI-Enabled Advisory</h2>
         <p>Most organizations are aware that AI and automation can create value. Fewer know where to start, which use cases are genuinely ready for deployment, and how to build a roadmap that accounts for their operational, regulatory, and governance requirements.</p>
         <p>We help organizations move beyond AI awareness into practical, accountable deployment. That means understanding how AI models reason, how agents are structured and connected to enterprise systems, and how multi-agent workflows can be orchestrated to automate complex business processes.</p>
         <p>Our approach starts with a disciplined assessment of your current processes, identifying where manual effort, error rates, and cycle time create the most drag. We then build a prioritized use case roadmap with ROI models and future-state designs that give your leadership a credible, defensible path forward.</p>
-        <a href="/contact" class="btn-primary">Request an Assessment</a>
+        <a href="contact.html#schedule" class="btn-primary">Schedule a Conversation</a>
       </div>
       <div class="service-right">
         <div class="info-card">
@@ -522,6 +475,10 @@
           </ul>
         </div>
         <div class="info-card">
+          <h3>The First 30 Days</h3>
+          <p>We inventory your current processes and quantify the labor behind them, then rank the strongest automation and AI opportunities by value and readiness.</p>
+        </div>
+        <div class="info-card">
           <h3>Outcomes</h3>
           <ul>
             <li>A prioritized, defensible automation roadmap</li>
@@ -535,15 +492,15 @@
   </div>
 
   <!-- TAB 3: Agile Portfolio Governance -->
-  <div class="tab-panel" id="tab-apg">
-    <div class="tab-banner" style="background: linear-gradient(to right, rgba(11,31,58,0.30) 30%, rgba(11,31,58,0.08) 100%), url('tab-governance.jpg') center center / cover no-repeat; height: 220px; border-radius: 6px; margin-bottom: 2rem;"></div>
+  <div class="tab-panel" id="tab-apg" role="tabpanel" aria-labelledby="tabbtn-apg">
+    <div class="tab-banner tab-banner-gov" aria-hidden="true" style="background: url('governance-banner.jpg') center center / cover no-repeat; height: 300px; margin-bottom: 2rem;"></div>
     <div class="service-layout">
       <div class="service-left">
         <h2>Agile Portfolio Governance</h2>
         <p>Organizations running dozens of agile teams often find that the frameworks meant to increase speed and flexibility create a different problem at scale. Individual teams are productive but portfolio-level visibility breaks down. Leadership cannot reliably see whether the most important initiatives are on track, where dependencies are creating risk, or whether delivery capacity is aligned to strategic priorities.</p>
         <p>We bring structure and visibility to complex portfolio environments without disrupting the agile practices that teams depend on. That means building governance that connects executive decision-making to team-level execution, establishing measurement frameworks that surface the right information at the right level, and ensuring that portfolio investments are traceable to strategic outcomes.</p>
-        <p>Our methodology adapts to your existing agile framework rather than replacing it. We have applied this approach across portfolios spanning hundreds of teams at major financial institutions, building the alignment and accountability that makes large-scale agile delivery reliable. <a href="/case-studies" style="color:var(--cyan);font-weight:600;text-decoration:none;">See how we did it &rsaquo;</a></p>
-        <a href="/contact" class="btn-primary">Talk About Your Portfolio</a>
+        <p>Our methodology adapts to your existing agile framework rather than replacing it. We have applied this approach across portfolios spanning hundreds of teams at major financial institutions, building the alignment and accountability that makes large-scale agile delivery reliable. <a href="case-studies.html#case1" style="color:var(--cyan);font-weight:600;text-decoration:none;">See how we did it &rsaquo;</a></p>
+        <a href="contact.html#schedule" class="btn-primary">Schedule a Conversation</a>
       </div>
       <div class="service-right">
         <div class="info-card">
@@ -566,6 +523,10 @@
           </ul>
         </div>
         <div class="info-card">
+          <h3>The First 30 Days</h3>
+          <p>We assess your portfolio and agile maturity, then show where visibility breaks down between teams and leadership and which dependencies carry the most risk.</p>
+        </div>
+        <div class="info-card">
           <h3>Outcomes</h3>
           <ul>
             <li>Executive visibility from strategy to team-level execution</li>
@@ -585,26 +546,37 @@
   <div class="cta-inner">
     <div id="cta-ete">
       <h2>Let's talk about your transformation program.</h2>
-      <p>Schedule a conversation or send us a message.</p>
-      <a href="/contact" class="btn-primary">Discuss Your Program</a>
+      <p>The first conversation is 30 minutes and about your situation.</p>
+      <a href="contact.html#schedule" class="btn-primary">Schedule a Conversation</a>
     </div>
     <div id="cta-ai">
       <h2>Ready to assess your automation opportunities?</h2>
       <p>Start with a conversation.</p>
-      <a href="/contact" class="btn-primary">Request an Assessment</a>
+      <a href="contact.html#schedule" class="btn-primary">Schedule a Conversation</a>
     </div>
     <div id="cta-apg">
       <h2>We've built portfolio governance at scale.</h2>
       <p>Let's talk about yours.</p>
-      <a href="/contact" class="btn-primary">Talk About Your Portfolio</a>
+      <a href="contact.html#schedule" class="btn-primary">Schedule a Conversation</a>
     </div>
   </div>
 </section>
 
 <!-- FOOTER -->
 <footer>
-  <p>© 2026 OnBizness Group &nbsp;·&nbsp; Odessa, FL &nbsp;·&nbsp; <a href="tel:+18133347932">(813) 334-7932</a> &nbsp;·&nbsp; <a href="mailto:contact@onbiznessgroup.com">contact@onbiznessgroup.com</a></p>
-  <p style="margin-top:0.5rem; font-size:0.75rem;">Senior Led. Hands On. Enterprise Ready.</p>
+  <div class="wrap">
+    <div>
+      <p>&copy; 2026 OnBizness Group</p>
+      <p>Odessa, FL</p>
+    </div>
+    <div>
+      <p><a href="tel:+18133347932">(813) 334-7932</a></p>
+      <p><a href="mailto:contact@onbiznessgroup.com">contact@onbiznessgroup.com</a></p>
+    </div>
+    <div>
+      <p>Senior Led. Hands On. Enterprise Ready.</p>
+    </div>
+  </div>
 </footer>
 
 <script>
@@ -625,30 +597,36 @@
       document.body.style.overflow = '';
     }
   });
-  function showTab(id) {
+  function showTab(id, moveFocus) {
     document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
-    document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+    document.querySelectorAll('.tab-btn').forEach(b => {
+      const on = b.id === 'tabbtn-' + id;
+      b.classList.toggle('active', on);
+      b.setAttribute('aria-selected', on ? 'true' : 'false');
+      b.setAttribute('tabindex', on ? '0' : '-1');
+      if (on && moveFocus) b.focus();
+    });
     document.getElementById('tab-' + id).classList.add('active');
-    event.target.classList.add('active');
     document.querySelectorAll('.cta-section [id^="cta-"]').forEach(c => c.style.display = 'none');
     document.getElementById('cta-' + id).style.display = 'block';
     history.replaceState(null, '', '#' + id);
   }
+  // Arrow keys, Home and End move between tabs
+  document.querySelector('.tab-nav').addEventListener('keydown', function (e) {
+    const ids = ['ete', 'ai', 'apg'];
+    const cur = ids.findIndex(i => document.getElementById('tabbtn-' + i).getAttribute('aria-selected') === 'true');
+    let next = null;
+    if (e.key === 'ArrowRight') next = (cur + 1) % ids.length;
+    else if (e.key === 'ArrowLeft') next = (cur + ids.length - 1) % ids.length;
+    else if (e.key === 'Home') next = 0;
+    else if (e.key === 'End') next = ids.length - 1;
+    if (next !== null) { e.preventDefault(); showTab(ids[next], true); }
+  });
 
   // On page load, activate tab based on URL hash
   (function() {
     const hash = window.location.hash.replace('#', '');
-    const validTabs = ['ete', 'ai', 'apg'];
-    if (hash && validTabs.includes(hash)) {
-      document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
-      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
-      document.getElementById('tab-' + hash).classList.add('active');
-      document.querySelectorAll('.tab-btn').forEach(b => {
-        if (b.getAttribute('onclick').includes("'" + hash + "'")) b.classList.add('active');
-      });
-      document.querySelectorAll('.cta-section [id^="cta-"]').forEach(c => c.style.display = 'none');
-      document.getElementById('cta-' + hash).style.display = 'block';
-    }
+    if (['ete', 'ai', 'apg'].includes(hash)) showTab(hash);
   })();
 </script>
 
